@@ -1,0 +1,9 @@
+embedder: DINO
+dataset: sicap-mil 
+version_name: scratch
+num_classes: 1
+weights: /app/Research/dino/out_sicapmil_800epoch_paper/checkpoint0799.pth
+backbone: vit_small 
+imagenet_normalize: 1
+fold: SICAP-extended
+

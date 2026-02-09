@@ -1,0 +1,8 @@
+embedder: DINO
+dataset: tcga 
+version_name: scratch_100e1
+num_classes: 2048
+weights: /app/Research/dino/out_tcga_fold_0/checkpoint0099.pth
+backbone: vit_small 
+imagenet_normalize: 1
+fold: fold_0

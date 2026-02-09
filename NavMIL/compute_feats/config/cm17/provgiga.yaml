@@ -1,0 +1,9 @@
+embedder: provgiga
+dataset: camelyon17
+version_name: init
+num_classes: 1
+backbone: provgiga_tile_encoder 
+imagenet_normalize: 1
+bags_path: clam/no_otsu/patches/
+fold_name: stratified_60_20_20_rand42
+fold: fold_0

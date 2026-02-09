@@ -1,0 +1,9 @@
+embedder: DinoV1_orig
+dataset: camelyon17
+version_name: ""
+num_classes: 1
+backbone: DINO_vits16
+imagenet_normalize: 1
+bags_path: clam/no_otsu/patches/ 
+fold_name: stratified_60_20_20_rand42
+fold: fold_0

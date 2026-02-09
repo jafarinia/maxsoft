@@ -1,0 +1,10 @@
+embedder: DINO
+dataset: camelyon16
+version_name: scratch
+num_classes: 2048
+weights: /app/Research/dino/out_cm16_subset/checkpoint0099.pth
+backbone: vit_small 
+imagenet_normalize: 1
+bags_path: sampled
+fold_name: fold1
+fold: fold1_50

@@ -1,0 +1,7 @@
+embedder: UNI
+dataset: tcga 
+version_name: init
+num_classes: 1
+backbone: UNI_encoder 
+imagenet_normalize: 1
+fold: fold_0

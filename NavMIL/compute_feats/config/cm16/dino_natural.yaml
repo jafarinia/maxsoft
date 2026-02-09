@@ -1,0 +1,9 @@
+embedder: DinoV1_orig
+dataset: camelyon16
+version_name: ""
+num_classes: 1
+backbone: DINO_vits16
+imagenet_normalize: 1
+bags_path: sampled 
+fold_name: fold1
+fold: fold1_100

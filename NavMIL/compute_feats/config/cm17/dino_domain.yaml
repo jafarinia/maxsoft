@@ -1,0 +1,10 @@
+embedder: DINO
+dataset: camelyon17
+version_name: scratch
+num_classes: 2048
+weights: /app/Research/dino_normal/out_clam_no_otsu_stratified/checkpoint0099.pth
+backbone: vit_small 
+imagenet_normalize: 1
+bags_path: clam/no_otsu/patches/ 
+fold_name: stratified_60_20_20_rand42
+fold: fold_0

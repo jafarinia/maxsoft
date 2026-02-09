@@ -1,0 +1,7 @@
+embedder: DinoV1_orig
+dataset: sicap-mil
+version_name: natural
+num_classes: 1
+backbone: DINO_vits16
+imagenet_normalize: 1
+fold: SICAP-extended

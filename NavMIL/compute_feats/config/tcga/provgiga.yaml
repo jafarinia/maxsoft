@@ -1,0 +1,7 @@
+embedder: provgiga
+dataset: tcga 
+version_name: init
+num_classes: 1
+backbone: provgiga_tile_encoder
+imagenet_normalize: 1
+fold: fold_0
